@@ -1,0 +1,25 @@
+[package]
+name = "caramel-engine"
+description = "Caramel-2 text-to-speech engine"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[features]
+cuda = ["caramel-core/cuda"]
+metal = ["caramel-core/metal"]
+mkl = ["caramel-core/mkl"]
+
+[dependencies]
+caramel-core = { path = "../caramel-core" }
+caramel-vocoder = { path = "../caramel-vocoder" }
+candle-core.workspace = true
+anyhow.workspace = true
+hound.workspace = true
+rustfft.workspace = true
+rand_chacha.workspace = true
+rand_distr.workspace = true
+chrono.workspace = true
+
+[dev-dependencies]
+serde_json.workspace = true

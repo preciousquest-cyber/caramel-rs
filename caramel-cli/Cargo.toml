@@ -1,0 +1,21 @@
+[package]
+name = "caramel-cli"
+description = "Caramel-2 command line"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "caramel"
+path = "src/main.rs"
+
+[features]
+cuda = ["caramel-engine/cuda"]
+metal = ["caramel-engine/metal"]
+mkl = ["caramel-engine/mkl"]
+
+[dependencies]
+caramel-engine = { path = "../caramel-engine" }
+candle-core.workspace = true
+anyhow.workspace = true
+clap.workspace = true

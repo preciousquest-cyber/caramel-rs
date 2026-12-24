@@ -1,0 +1,19 @@
+[package]
+name = "caramel-core"
+description = "Caramel-2 acoustic model and tokenizer"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[features]
+cuda = ["candle-core/cuda"]
+metal = ["candle-core/metal"]
+mkl = ["candle-core/mkl"]
+
+[dependencies]
+candle-core.workspace = true
+tokenizers.workspace = true
+anyhow.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+regex.workspace = true
